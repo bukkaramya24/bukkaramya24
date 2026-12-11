@@ -6,7 +6,7 @@
   <h3>Python Developer</h3>
   <p>Hyderabad, Telangana, India</p>
   <p>
-    <a href="https://linkedin.com/in/bukka-ramya-351675353">LinkedIn</a> •
+    <a href="https://www.linkedin.com/in/ramya-bukka/">LinkedIn</a> •
     <a href="https://github.com/bukkaramya24">GitHub</a> •
     <a href="https://leetcode.com/u/BukkaRamya24/">LeetCode</a>
   </p>
