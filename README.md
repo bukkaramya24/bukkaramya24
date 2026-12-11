@@ -1,82 +1,78 @@
 <!-- Profile README for github.com/bukkaramya24 -->
 
 <div align="center">
-  <img src="https://github.com/bukkaramya24.png" width="150" alt="Ramya Bukka - GitHub profile photo" />
-  <h1>Hi, I'm Ramya Bukka 👋</h1>
+  <img src="https://github.com/bukkaramya24.png" width="150" alt="Ramya Bukka professional profile photo" />
+  <h1>Ramya Bukka</h1>
   <h3>Python Developer</h3>
   <p>Hyderabad, Telangana, India</p>
   <p>
     <a href="https://www.linkedin.com/in/ramya-bukka/">LinkedIn</a> •
-    <a href="https://github.com/bukkaramya24">GitHub</a> •
-    <a href="https://leetcode.com/u/BukkaRamya24/">LeetCode</a>
+    <a href="https://portfolio-ramya-neon.vercel.app/">Portfolio</a> •
+    <a href="https://leetcode.com/u/BukkaRamya24/">LeetCode</a> •
+    <a href="mailto:bukkaramya24@gmail.com">Email</a>
   </p>
 </div>
 
 ---
 
-## About Me
+## About
 
-I am a Python Developer with a Bachelor of Technology degree and an interest in building practical, user-focused applications. I enjoy developing web applications, working with databases, and solving programming problems. I focus on writing clear, maintainable code and continuously strengthening my development skills through hands-on projects.
+Python Developer and B.Tech graduate focused on building practical web applications and strengthening backend development skills. Interested in Python development, REST API design, responsive user interfaces, and solving real-world problems through technology.
+
+**Motivation:** Continuous learning through hands-on projects, thoughtful problem-solving, and building useful applications.
 
 ## Technical Skills
 
-**Programming:** Python, JavaScript, SQL  
-**Backend:** Django  
-**Frontend:** HTML5, CSS3, React  
-**Database:** SQLite, SQL  
-**Tools:** Git, GitHub, VS Code  
-**Cloud:** AWS Fundamentals
+- **Languages:** Python, JavaScript, SQL
+- **Frontend:** HTML, CSS, React.js
+- **Backend:** FastAPI, REST APIs
+- **Database & Storage:** SQL, SQLite, Local Storage
+- **Tools:** Git, GitHub, VS Code
+- **Additional Knowledge:** AWS Fundamentals, JWT Authentication
 
 ## Featured Projects
 
-### 1. [HostelHub](https://github.com/bukkaramya24/HostelHub)
-A hostel discovery and vacancy-listing project designed to help users explore accommodation options. The project is being developed in phases, with a React and Vite frontend.
+### [HostelHub – Full-Stack Hostel Management Platform](https://github.com/bukkaramya24/HostelHub)
+A hostel discovery platform with separate experiences for customers and hostel owners. Supports hostel listings, room availability, bookings, and owner management of property details, sharing options, pricing, and vacancies.
 
-**Technologies:** React, JavaScript, HTML, CSS, Vite
+**Tech Stack:** React.js, Python, FastAPI, JWT  
+**[Live Demo](https://hostel-hub-chi-sepia.vercel.app/)**
 
-### 2. [Job Application Tracker](https://github.com/bukkaramya24/job-application-tracker)
-A React application for organizing job applications in one place. Users can add and update applications, track statuses, search and filter records, and view dashboard statistics. Application information is stored in browser LocalStorage.
+### [Job Application Tracker](https://github.com/bukkaramya24/job-application-tracker)
+A web application for organizing job applications and tracking Applied, Interview, Selected, and Rejected statuses, with search, filtering, and browser-based data persistence.
 
-**Technologies:** React, JavaScript, React Router, LocalStorage, HTML, CSS, Vite
+**Tech Stack:** React.js, JavaScript, CSS, React Router, Context API, Local Storage  
+**[Live Demo](https://bukkaramya24.github.io/job-application-tracker/)**
 
-### 3. [Interactive Bookstore](https://github.com/bukkaramya24/interactive-bookstore)
-A responsive bookstore application where users can browse and search books, filter by category, view book details, manage a shopping cart, and complete a checkout flow.
+### [Interactive Bookstore](https://github.com/bukkaramya24/interactive-bookstore)
+An online bookstore featuring book browsing, search, filtering, book details, and shopping cart functionality, including quantity updates and price calculation.
 
-**Technologies:** React, JavaScript, React Router, Context API, HTML, CSS, Vite
+**Tech Stack:** React.js, JavaScript, React Router, Context API, CSS  
+**[Live Demo](https://interactive-bookstore-green.vercel.app/)**
 
-### 4. [Personal Portfolio](https://github.com/bukkaramya24/portfolio-ramya)
-My portfolio website, created to present my background, technical skills, projects, and professional links.
+### [Personal Portfolio](https://github.com/bukkaramya24/portfolio-ramya)
+A personal website showcasing professional background, technical skills, projects, and contact links.
 
-**Technologies:** React, JavaScript, HTML, CSS, Vite
+**[Visit Portfolio](https://portfolio-ramya-neon.vercel.app/)**
 
 ## Education
 
-**Bachelor of Technology**  
-AVN Institute of Engineering and Technology, Hyderabad  
-2022 – 2026 | CGPA: 8.00
+**Bachelor of Technology** — AVN Institute of Engineering and Technology, Hyderabad  
+2022–2026 | CGPA: 8.00/10
 
 ## Certifications
 
-- Data Analytics with Python — NPTEL (Elite, 61%)
+- NASSCOM Certificate
+- Data Analytics with Python — NPTEL Elite (61%)
 - Cloud Computing — NPTEL
 - Machine Learning — NPTEL
-- TCS iON Career Edge
 
 ## Problem Solving
 
-I practice coding problems on LeetCode to improve my programming fundamentals, logical thinking, and problem-solving approach.
-
-[Visit my LeetCode profile](https://leetcode.com/u/BukkaRamya24/)
-
-## GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bukkaramya24&show_icons=true&hide_border=true" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bukkaramya24&layout=compact&hide_border=true" height="165" alt="Most used languages" />
-</div>
+Regular practice on [LeetCode](https://leetcode.com/u/BukkaRamya24/) to strengthen programming fundamentals, logical thinking, and problem-solving skills.
 
 ---
 
 <div align="center">
-  <p>Thanks for visiting my profile! I'm always interested in learning, building, and connecting with others in tech.</p>
+  <p>Thanks for visiting! Always open to learning, building, and connecting with the tech community.</p>
 </div>
