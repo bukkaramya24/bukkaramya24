@@ -1,7 +1,7 @@
 <!-- Profile README for github.com/bukkaramya24 -->
 
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/u/208366561?v=4" width="130" alt="Ramya Bukka's GitHub profile photo" style="border-radius: 50%;" />
+  <img src="https://github.com/bukkaramya24.png" width="150" alt="Ramya Bukka - GitHub profile photo" />
   <h1>Hi, I'm Ramya Bukka 👋</h1>
   <h3>Python Developer</h3>
   <p>Hyderabad, Telangana, India</p>
